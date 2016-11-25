@@ -20,4 +20,4 @@ https://guides.github.com/features/mastering-markdown/
 
 ### Other
 
-* [Prose.io](https://prose.io/) - A pretty version of the Markdown editor. Another way to edit the copy in /_includes/_markdown/
+* [Prose.io](https://www.prose.io/) - A pretty version of the Markdown editor. Another way to edit the copy in /_includes/_markdown/
