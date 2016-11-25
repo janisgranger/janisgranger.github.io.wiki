@@ -22,4 +22,4 @@ https://guides.github.com/features/mastering-markdown/
 
 * [Prose.io](https://www.prose.io/) - A pretty version of the Markdown editor. Another way to edit the copy in /_includes/_markdown/
 
-* Sometimes trying to use special characters when writing code can be troublesome. If quotes (", ') or other special characters aren't being interpreted as you'd like, try 'escaping' them. This is done by putting a backslash '\' before the special characters you want to be interpreted as _actual_ quotes.
+* Character Escaping - Sometimes trying to use special characters when writing code can be troublesome. If quotes (", ') or other special characters aren't being interpreted as you'd like, try 'escaping' them. This is done by putting a backslash '\' before the special characters 
