@@ -20,4 +20,4 @@ https://guides.github.com/features/mastering-markdown/
 
 ### Other
 
-A pretty version of the Markdown editor. Another way to edit the copy in /_includes/_markdown/
+* prose.io - A pretty version of the Markdown editor. Another way to edit the copy in /_includes/_markdown/
